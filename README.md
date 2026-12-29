@@ -1,8 +1,12 @@
-## Plant Trait Ontology · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Plant Trait Ontology · Independent study guide
 
 [Explore Plant Trait Ontology in WebVOWL](https://webvowl.thompsonaxiomata.com/#to-official) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/to/) · [Publisher resource](https://obofoundry.org/ontology/to.html)
 
 2026-01-14 · Planteome. Release OWL. Imported files are not included. [Publisher download](https://raw.githubusercontent.com/Planteome/plant-trait-ontology/79b37249c6d0697882a1351c991b7a40fe558645/to.owl)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Plant Trait Ontology (TO) architecture: reused ontologies, domain"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
 <p align="center"><a href="https://thompson-axiomata.github.io/plant-trait-ontology/"><img src="https://raw.githubusercontent.com/thompson-axiomata/plant-trait-ontology/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Plant Trait Ontology, 32 of its best-connected classes"></a></p>
 
@@ -50,8 +54,3 @@ Key Ontology File Formats
 Or via http://planteome.org/
 
 All releases can be found here:  https://github.com/Planteome/plant-trait-ontology/releases 	
-
-
-
-
-
