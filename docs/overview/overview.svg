@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1758 933" role="img" aria-labelledby="t d" font-family="Roboto, Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">Plant Trait Ontology (TO) architecture</title>
+<desc id="d">Reused ontologies: Plant Ontology; Domain: multi-tissue plant structure morphology trait, biochemical trait, collective plant structure morphology trait, plant stress response trait, cardinal part of a multi-tissue plant structure morphology trait, plant quality trait, plant growth and development trait, portion of plant tissue morphology trait</desc>
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#0c2946"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#b45f2a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="46" y="66" font-size="34" font-weight="700" fill="#0c2946">Plant Trait Ontology (TO)</text>
+<text x="46" y="98" font-size="17" fill="#4c5d69">Measurable traits of plants</text>
+<text x="46" y="126" font-size="14" fill="#008881" font-weight="700">1,605 classes · 16 properties</text>
+<rect x="24" y="176.0" width="1710.0" height="152.0" rx="16" fill="#e8edf3"/><rect x="24" y="176.0" width="6" height="152.0" rx="3" fill="#0c2946"/>
+<text x="46.0" y="210.0" font-size="18" fill="#0c2946" font-weight="700">Reused ontologies</text>
+<text x="46.0" y="233.0" font-size="13" fill="#4c5d69" font-weight="400">Terms from the Plant</text>
+<text x="46.0" y="251.0" font-size="13" fill="#4c5d69" font-weight="400">Ontology</text>
+<rect x="24" y="409.0" width="1710.0" height="410.0" rx="16" fill="#e2f3f1"/><rect x="24" y="409.0" width="6" height="410.0" rx="3" fill="#008881"/>
+<text x="46.0" y="443.0" font-size="18" fill="#008881" font-weight="700">Domain</text>
+<text x="46.0" y="466.0" font-size="13" fill="#4c5d69" font-weight="400">Main branches defined here</text>
+<path d="M809.0 541.0L809.0 648.8Q809.0 657.8 818.0 657.8L1166.0 657.8Q1175.0 657.8 1175.0 648.8L1175.0 541.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M809.0 541.0L809.0 648.8Q809.0 657.8 818.0 657.8L1166.0 657.8Q1175.0 657.8 1175.0 648.8L1175.0 541.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1183.0 429.0L1183.0 407.8Q1183.0 398.8 1174.0 398.8L1019.0 398.8Q1010.0 398.8 1010.0 389.8L1010.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1183.0 429.0L1183.0 407.8Q1183.0 398.8 1174.0 398.8L1019.0 398.8Q1010.0 398.8 1010.0 389.8L1010.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M817.0 687.0L817.0 579.2Q817.0 570.2 808.0 570.2L782.0 570.2Q773.0 570.2 773.0 561.2L773.0 541.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M817.0 687.0L817.0 579.2Q817.0 570.2 808.0 570.2L782.0 570.2Q773.0 570.2 773.0 561.2L773.0 541.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M817.0 429.0L817.0 347.2Q817.0 338.2 826.0 338.2L929.0 338.2Q938.0 338.2 938.0 329.2L938.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M817.0 429.0L817.0 347.2Q817.0 338.2 826.0 338.2L929.0 338.2Q938.0 338.2 938.0 329.2L938.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1201.0 687.0L1201.0 608.4Q1201.0 599.4 1192.0 599.4L1001.0 599.4Q992.0 599.4 992.0 590.4L992.0 377.5Q992.0 368.5 1001.0 368.5L1037.0 368.5Q1046.0 368.5 1046.0 359.5L1046.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1201.0 687.0L1201.0 608.4Q1201.0 599.4 1192.0 599.4L1001.0 599.4Q992.0 599.4 992.0 590.4L992.0 377.5Q992.0 368.5 1001.0 368.5L1037.0 368.5Q1046.0 368.5 1046.0 359.5L1046.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M781.0 687.0L781.0 608.4Q781.0 599.4 772.0 599.4L478.0 599.4Q469.0 599.4 469.0 608.4L469.0 687.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M781.0 687.0L781.0 608.4Q781.0 599.4 772.0 599.4L478.0 599.4Q469.0 599.4 469.0 608.4L469.0 687.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1165.0 687.0L1165.0 637.6Q1165.0 628.6 1156.0 628.6L854.0 628.6Q845.0 628.6 845.0 619.6L845.0 541.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1165.0 687.0L1165.0 637.6Q1165.0 628.6 1156.0 628.6L854.0 628.6Q845.0 628.6 845.0 619.6L845.0 541.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M853.0 687.0L853.0 579.2Q853.0 570.2 862.0 570.2L994.0 570.2Q1003.0 570.2 1003.0 561.2L1003.0 347.2Q1003.0 338.2 994.0 338.2L983.0 338.2Q974.0 338.2 974.0 329.2L974.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M853.0 687.0L853.0 579.2Q853.0 570.2 862.0 570.2L994.0 570.2Q1003.0 570.2 1003.0 561.2L1003.0 347.2Q1003.0 338.2 994.0 338.2L983.0 338.2Q974.0 338.2 974.0 329.2L974.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M443.0 541.0L443.0 565.2Q443.0 570.2 438.0 570.2L438.0 570.2Q433.0 570.2 433.0 575.2L433.0 687.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M443.0 541.0L443.0 565.2Q443.0 570.2 438.0 570.2L438.0 570.2Q433.0 570.2 433.0 575.2L433.0 687.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<rect x="959.9" y="646.8" width="64.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="992.0" y="662.3" font-size="13" fill="#8a4315" text-anchor="middle">part of</text>
+<rect x="1054.0" y="387.8" width="85.0" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1096.5" y="403.2" font-size="13" fill="#8a4315" text-anchor="middle">inheres in</text>
+<rect x="762.9" y="559.2" width="64.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="795.0" y="574.7" font-size="13" fill="#8a4315" text-anchor="middle">part of</text>
+<rect x="835.0" y="327.2" width="85.0" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="877.5" y="342.8" font-size="13" fill="#8a4315" text-anchor="middle">inheres in</text>
+<rect x="1054.0" y="588.4" width="85.0" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1096.5" y="603.9" font-size="13" fill="#8a4315" text-anchor="middle">inheres in</text>
+<rect x="592.9" y="588.4" width="64.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="625.0" y="603.9" font-size="13" fill="#8a4315" text-anchor="middle">part of</text>
+<rect x="972.9" y="617.6" width="64.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1005.0" y="633.1" font-size="13" fill="#8a4315" text-anchor="middle">part of</text>
+<rect x="885.5" y="559.2" width="85.0" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="928.0" y="574.7" font-size="13" fill="#8a4315" text-anchor="middle">inheres in</text>
+<rect x="405.9" y="559.2" width="64.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="438.0" y="574.7" font-size="13" fill="#8a4315" text-anchor="middle">part of</text>
+<rect x="874.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M874.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="886.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Plant Ontology</text>
+<text x="1098.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">18</text>
+<text x="886.0" y="250.0" font-size="13.5" fill="#19242d" >plant structures that</text>
+<text x="886.0" y="271.0" font-size="13.5" fill="#19242d" >traits are measured on</text>
+<rect x="691.0" y="429.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M691.0 439.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="703.0" y="452.0" font-size="13" fill="#fff" font-weight="700">Multi-tissue plant struct…</text>
+<text x="915.0" y="452.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">396</text>
+<text x="703.0" y="483.0" font-size="13.5" fill="#19242d" >plant organ morphology trait</text>
+<text x="703.0" y="504.0" font-size="13.5" fill="#19242d" >fruit morphology trait</text>
+<text x="703.0" y="525.0" font-size="13.5" fill="#19242d" >seed morphology trait</text>
+<rect x="325.0" y="429.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M325.0 439.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="337.0" y="452.0" font-size="15" fill="#fff" font-weight="700">Biochemical trait</text>
+<text x="549.0" y="452.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">283</text>
+<text x="337.0" y="483.0" font-size="13.5" fill="#19242d" >mineral and ion content trait</text>
+<text x="337.0" y="504.0" font-size="13.5" fill="#19242d" >metabolite content trait</text>
+<text x="337.0" y="525.0" font-size="13.5" fill="#19242d" >plant nutrient response trait</text>
+<rect x="1057.0" y="429.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1057.0 439.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1069.0" y="452.0" font-size="13" fill="#fff" font-weight="700">Collective plant structur…</text>
+<text x="1281.0" y="452.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">194</text>
+<text x="1069.0" y="483.0" font-size="13.5" fill="#19242d" >collective plant organ structure…</text>
+<text x="1069.0" y="504.0" font-size="13.5" fill="#19242d" >collective organ part structure…</text>
+<rect x="1423.0" y="429.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1423.0 439.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1435.0" y="452.0" font-size="13" fill="#fff" font-weight="700">Plant stress response tra…</text>
+<text x="1647.0" y="452.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">195</text>
+<text x="1435.0" y="483.0" font-size="13.5" fill="#19242d" >biotic plant stress trait</text>
+<text x="1435.0" y="504.0" font-size="13.5" fill="#19242d" >abiotic plant stress response tr…</text>
+<text x="1435.0" y="525.0" font-size="13.5" fill="#19242d" >mimic response</text>
+<rect x="1057.0" y="687.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1057.0 697.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1069.0" y="710.0" font-size="13" fill="#fff" font-weight="700">Cardinal part of a multi-…</text>
+<text x="1281.0" y="710.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">118</text>
+<text x="1069.0" y="741.0" font-size="13.5" fill="#19242d" >cardinal organ part morphology t…</text>
+<text x="1069.0" y="762.0" font-size="13.5" fill="#19242d" >caruncle color</text>
+<text x="1069.0" y="783.0" font-size="13.5" fill="#19242d" >hilum morphology trait</text>
+<rect x="325.0" y="687.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M325.0 697.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="337.0" y="710.0" font-size="15" fill="#fff" font-weight="700">Plant quality trait</text>
+<text x="549.0" y="710.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">94</text>
+<text x="337.0" y="741.0" font-size="13.5" fill="#19242d" >fruit quality trait</text>
+<text x="337.0" y="762.0" font-size="13.5" fill="#19242d" >processing quality trait</text>
+<text x="337.0" y="783.0" font-size="13.5" fill="#19242d" >seed quality trait</text>
+<rect x="1423.0" y="687.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1423.0 697.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1435.0" y="710.0" font-size="13" fill="#fff" font-weight="700">Plant growth and developm…</text>
+<text x="1647.0" y="710.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">100</text>
+<text x="1435.0" y="741.0" font-size="13.5" fill="#19242d" >plant structure growth and devel…</text>
+<text x="1435.0" y="762.0" font-size="13.5" fill="#19242d" >plant phenological trait</text>
+<rect x="691.0" y="687.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M691.0 697.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="703.0" y="710.0" font-size="13" fill="#fff" font-weight="700">Portion of plant tissue mo…</text>
+<text x="915.0" y="710.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">62</text>
+<text x="703.0" y="741.0" font-size="13.5" fill="#19242d" >endosperm morphology trait</text>
+<text x="703.0" y="762.0" font-size="13.5" fill="#19242d" >vascular tissue morphology trait</text>
+<text x="703.0" y="783.0" font-size="13.5" fill="#19242d" >seed coat morphology trait</text>
+<text x="46.0" y="857.0" font-size="13" fill="#19242d" font-weight="700">How to read it</text>
+<path d="M156 853.0h44" stroke="#b45f2a" stroke-dasharray="7 4" stroke-width="2" marker-end="url(#r)"/>
+<text x="210.0" y="857.0" font-size="13" fill="#4c5d69" >strongest relations between modules</text>
+<text x="446.0" y="857.0" font-size="13" fill="#4c5d69" >Numbers count classes. Names are the main classes or attributes inside.</text>
+<path d="M24 877.0h1710.0" stroke="#dce3eb"/>
+<text x="46.0" y="905.0" font-size="13" fill="#4c5d69" >Source: TO, repository release</text>
+</svg>

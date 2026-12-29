@@ -17,7 +17,4 @@ Or via http://planteome.org/
 
 All releases can be found here:  https://github.com/Planteome/plant-trait-ontology/releases 	
 
-
-
-
-
+New here? The [overview](docs/overview/README.md) has a map of the main parts, a sample query and a graph you can browse.
