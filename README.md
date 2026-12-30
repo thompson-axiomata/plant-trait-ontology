@@ -28,8 +28,6 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-**Used in [RootViewer](https://rootviewer.com/)**, a 3D plant growth viewer. RootViewer is a Thompson Axiomata project, owned by Brent Thompson. Its ontology uses TO classes for traits such as plant height.
-
 This Thompson Axiomata fork follows [Planteome/plant-trait-ontology](https://github.com/Planteome/plant-trait-ontology) at [`79b37249c6`](https://github.com/Planteome/plant-trait-ontology/commit/79b37249c6d0697882a1351c991b7a40fe558645). The diagram, documentation and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
 
 <p><img src="https://raw.githubusercontent.com/thompson-axiomata/plant-trait-ontology/axiomata-docs/resources/brand-mark.svg" width="20" alt=""> Guide by <a href="https://thompsonaxiomata.com/about?utm_source=github&utm_medium=readme&utm_campaign=plant-trait-ontology">Brent Alexander Thompson</a>, <a href="https://thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=plant-trait-ontology">Thompson Axiomata LLC</a> · <a href="https://thompsonaxiomata.com/services/ontology-development?utm_source=github&utm_medium=readme&utm_campaign=plant-trait-ontology">Ontology development</a> · <a href="https://thompsonaxiomata.com/services/permanent-identifiers?utm_source=github&utm_medium=readme&utm_campaign=plant-trait-ontology">Permanent identifiers</a> · <a href="https://learn.thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=plant-trait-ontology">Learn</a> · <a href="https://thompsonaxiomata.com/contact?utm_source=github&utm_medium=readme&utm_campaign=plant-trait-ontology">Book a call</a></p>
